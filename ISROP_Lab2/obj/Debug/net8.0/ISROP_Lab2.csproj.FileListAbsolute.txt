@@ -1,0 +1,14 @@
+C:\Users\Student_15\source\repos\ISROP_Lab2\bin\Debug\net8.0\ISROP_Lab2.exe
+C:\Users\Student_15\source\repos\ISROP_Lab2\bin\Debug\net8.0\ISROP_Lab2.deps.json
+C:\Users\Student_15\source\repos\ISROP_Lab2\bin\Debug\net8.0\ISROP_Lab2.runtimeconfig.json
+C:\Users\Student_15\source\repos\ISROP_Lab2\bin\Debug\net8.0\ISROP_Lab2.dll
+C:\Users\Student_15\source\repos\ISROP_Lab2\bin\Debug\net8.0\ISROP_Lab2.pdb
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\ISROP_Lab2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\ISROP_Lab2.AssemblyInfoInputs.cache
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\ISROP_Lab2.AssemblyInfo.cs
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\ISROP_Lab2.csproj.CoreCompileInputs.cache
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\ISROP_Lab2.dll
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\refint\ISROP_Lab2.dll
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\ISROP_Lab2.pdb
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\ISROP_Lab2.genruntimeconfig.cache
+C:\Users\Student_15\source\repos\ISROP_Lab2\obj\Debug\net8.0\ref\ISROP_Lab2.dll
